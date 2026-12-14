@@ -48,6 +48,10 @@ Akshara Singh
 
 GitHub: [singhakshra111-ops](https://github.com/singhakshra111-ops)
 
+## 📸 Screenshot
+
+![Currency Converter](screenshots/currency-converter.png)
+
 ## 📚 What I Learned
 
 - Working with JavaScript Fetch API.
