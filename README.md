@@ -47,3 +47,15 @@ Currency-Converter/
 Akshara Singh
 
 GitHub: [singhakshra111-ops](https://github.com/singhakshra111-ops)
+
+## 📚 What I Learned
+
+- Working with JavaScript Fetch API.
+- Handling asynchronous operations.
+- Updating the DOM dynamically.
+- Integrating external APIs.
+- Working with Git and GitHub.
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/singhakshra111-ops
