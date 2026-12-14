@@ -5,7 +5,7 @@ A simple and user-friendly currency converter built using HTML, CSS, and JavaScr
 
 ## 🚀 Live Demo
 
-[Click here to try the Currency Converter](https://singhakshra111-ops.github.io/Currency-Converter/)
+[Click here to try the Currency Converter](http://currency-converter.singhakshra111.workers.dev/)
 
 ## ✨ Features
 
